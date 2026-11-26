@@ -2,7 +2,10 @@
 Type=Application
 Name=Таймер выключения
 Comment=Выключение ноутбука по таймеру
-Exec=/home/weit/Документы/timer/dist/shutdown-timer
+Exec=shutdown-timer
+TryExec=shutdown-timer
+Icon=system-shutdown
 Terminal=false
 Categories=Utility;
 StartupNotify=true
+StartupWMClass=io.github.Weit145.ShutdownTimer

@@ -1,0 +1,17 @@
+.timer-window { background-color: @theme_bg_color; }
+.app-heading { font-size: 25px; font-weight: 700; }
+.preset { padding: 9px 7px; border-radius: 9px; }
+.time-field { font-size: 24px; font-weight: 600; border-radius: 10px; }
+.time-field text { padding: 10px 6px; }
+.countdown-card {
+  background-color: alpha(@theme_fg_color, 0.045);
+  border: 1px solid alpha(@theme_fg_color, 0.08);
+  border-radius: 18px;
+  padding: 24px 18px;
+}
+.countdown-caption { font-size: 10px; font-weight: 600; letter-spacing: 1.5px; opacity: 0.6; }
+.countdown { font-family: monospace; font-size: 48px; font-weight: 700; }
+.main-action { padding: 13px; border-radius: 11px; font-weight: 600; }
+.error { color: @error_color; font-size: 12px; }
+progressbar trough { min-height: 5px; border-radius: 5px; }
+progressbar progress { min-height: 5px; border-radius: 5px; }
